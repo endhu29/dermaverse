@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-display font-medium tracking-tight text-ink;
+  }
+
+  ::selection {
+    @apply bg-sage text-forest;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-forest ring-offset-2 ring-offset-cream;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-4xl border border-beige/80 bg-white/80 p-6 shadow-card backdrop-blur-sm;
+  }
+
+  .input {
+    @apply w-full rounded-2xl border border-beige bg-white/90 px-4 py-3 text-sm text-ink placeholder:text-muted/70 focus:border-forest focus:ring-2 focus:ring-forest/20;
+  }
+
+  .label {
+    @apply mb-2 block text-sm font-medium text-ink;
+  }
+
+  .link {
+    @apply text-forest underline-offset-4 hover:underline;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

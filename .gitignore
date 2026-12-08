@@ -1,0 +1,98 @@
+# ---------------------------------------------------------------------------
+# Environment / secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Node / frontend
+# ---------------------------------------------------------------------------
+node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------------------------------------------------------------------------
+# Database
+# ---------------------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+database/backups/*
+!database/backups/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Private user data / uploads
+# ---------------------------------------------------------------------------
+uploads/*
+!uploads/.gitkeep
+!uploads/raw/.gitkeep
+!uploads/processed/.gitkeep
+!uploads/thumbnails/.gitkeep
+!uploads/temp/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Datasets and model artifacts
+# ---------------------------------------------------------------------------
+ai_model/datasets/*
+!ai_model/datasets/.gitkeep
+!ai_model/datasets/raw/.gitkeep
+!ai_model/datasets/processed/.gitkeep
+!ai_model/datasets/train/.gitkeep
+!ai_model/datasets/validation/.gitkeep
+!ai_model/datasets/test/.gitkeep
+ai_model/saved_models/*
+!ai_model/saved_models/.gitkeep
+!ai_model/saved_models/checkpoints/.gitkeep
+!ai_model/saved_models/production/.gitkeep
+*.h5
+*.keras
+*.tflite
+*.pb
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# ---------------------------------------------------------------------------
+# Logs / OS / IDE
+# ---------------------------------------------------------------------------
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

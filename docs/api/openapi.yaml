@@ -1,0 +1,43 @@
+openapi: 3.0.3
+info:
+  title: Dermaverse API
+  version: 0.1.0
+  description: >
+    Starter OpenAPI document for the Dermaverse REST API.
+    Feature endpoints will be added as modules are implemented.
+servers:
+  - url: http://127.0.0.1:8000
+    description: Local development server
+tags:
+  - name: system
+    description: Service health and metadata
+  - name: auth
+    description: Registration, login, logout, JWT tokens
+  - name: users
+    description: User profile management
+  - name: uploads
+    description: Facial image upload and validation
+  - name: analysis
+    description: AI skin analysis results and history
+  - name: recommendations
+    description: Personalized skincare routines
+  - name: admin
+    description: Administrative management endpoints
+paths:
+  /health:
+    get:
+      tags:
+        - system
+      summary: Service health check
+      operationId: health_check
+      responses:
+        "200":
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok

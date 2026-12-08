@@ -1,0 +1,31 @@
+# Example model configuration.
+# Copy to model_config.yaml and adjust when training is implemented.
+
+app:
+  name: dermaverse
+  version: "0.1.0"
+
+model:
+  architecture: cnn
+  framework: tensorflow
+  input_size: [224, 224, 3]
+  batch_size: 32
+  epochs: 10
+  learning_rate: 0.0001
+  validation_split: 0.2
+  class_names: []
+
+preprocessing:
+  normalize: true
+  resize: true
+  color_mode: rgb
+
+inference:
+  confidence_threshold: 0.7
+  top_k: 3
+
+paths:
+  raw_dataset_dir: datasets/raw
+  processed_dataset_dir: datasets/processed
+  checkpoints_dir: saved_models/checkpoints
+  production_dir: saved_models/production
